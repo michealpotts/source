@@ -1,0 +1,31 @@
+{
+  "id": "cinder-warfiend",
+  "faction": "Inferno",
+  "species": "Cinder Warfiend",
+
+  "stages": {
+    "baby": {
+      "name": "Cinder Imp",
+      "stage": "Baby",
+      "description": "A mischievous fiery imp with glowing ember horns and tiny magma cracks across its skin. Sparks follow wherever it steps.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicicenzjajam7ox4tk3h74oug2g4bijpyvxlwrtadkbub4ipyoy64",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibghxun2cb6wn5aszymu7mpiqz3nbdfwctlalijgmmou5bysxrdke"
+    },
+
+    "young": {
+      "name": "Young Cinder Fiend",
+      "stage": "Young",
+      "description": "An adolescent fire fiend with growing molten spikes and sharper claws. Its fiery essence becomes more unstable as it matures.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeido2iur77x2t7idbcnkcxcdbh5zwmjk745fq7nwwbgzo45demwl34",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeietuf2addtmhucaciexf3bxvp2uq4khitgwqqgkps75gqupzhxxri"
+    },
+
+    "adult": {
+      "name": "Cinder Warfiend",
+      "stage": "Adult",
+      "description": "A fearsome infernal demon whose molten spikes radiate volcanic fury. Its burning presence scorches the battlefield.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicz4pu2bar3yewgzeococa3v5bupbj5b7brmigvwk6y73teddxjei",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibv5dpr3uwsmtetgyegxwqfag6dysg6wywnymawpelsalr525wslq"
+    }
+  }
+}

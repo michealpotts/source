@@ -1,0 +1,31 @@
+{
+  "id": "glacier-titanbear",
+  "faction": "Frost",
+  "species": "Glacier Titanbear",
+
+  "stages": {
+    "baby": {
+      "name": "Titanbear Cub",
+      "stage": "Baby",
+      "description": "A young frost bear cub with tiny crystalline plates forming along its back. Despite its size, the cub carries the raw strength of ancient glaciers.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigiepzgis4j4kyqv5elzwvnyfqs3ll3dcijnhrmpfqhoczpuxrt5e",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibv3yfckzy3hvzxl7x5ifra7dodg632ytzuvqu4vmay52pn7v6qiu"
+    },
+
+    "young": {
+      "name": "Young Titanbear",
+      "stage": "Young",
+      "description": "A developing Titanbear growing heavy ice armor on its shoulders and spine. Its paw steps crack the frost beneath as its primal strength awakens.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeic7mqymzhw25tnosjshviq3nlnaqgcglkpjuvlbcpkzlzfpsv5owq",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibec2awwbvp23ducbqxxumtufyzh5riaq4ahz3ziix4kir3wb7oha"
+    },
+
+    "adult": {
+      "name": "Glacier Titanbear",
+      "stage": "Adult",
+      "description": "The colossal Glacier Titanbear towers like a living mountain of frozen crystal. Each breath releases a wave of frost, echoing the ancient glaciers it was born from.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigpns4hcsojeqcvapq2ezo5oieb6lsw2hpbtazow4iarquodr2lua",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibgg7pzgxq54brwvlrguujimjfb4rilv6mdmacffhu73uqapwynlu"
+    }
+  }
+}

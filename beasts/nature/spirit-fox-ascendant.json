@@ -1,0 +1,31 @@
+{
+  "id": "spirit-fox-ascendant",
+  "faction": "Nature",
+  "species": "Spirit Fox Ascendant",
+
+  "stages": {
+    "baby": {
+      "name": "Spirit Foxling",
+      "stage": "Baby",
+      "description": "A tiny mystical foxling with glowing markings and a faint spirit tail bud. It carries the gentle light of the forest within.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigagl4cz533k7ju5pcnz5khj4dkex46ze4jfvap6ppiowqoaxshqe",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiadi54donf576plevqq75ym3fmsohnqqfwqygbrvzcim5rnzoltde"
+    },
+
+    "young": {
+      "name": "Young Spirit Fox",
+      "stage": "Young",
+      "description": "An adolescent fox with developing spirit markings and a growing ethereal tail. Wisps follow its steps through the woods.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiaztqssn3pp2o5nd66f56kbjhio6oml5z57gfpjeutnsdtk3iyrym",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiekttkqlneefahgg3dqbsq7oxsz56ynbwf4eex22gkqid6zyb2lou"
+    },
+
+    "adult": {
+      "name": "Spirit Fox Ascendant",
+      "stage": "Adult",
+      "description": "A majestic spirit fox crowned with glowing ethereal tails and luminous runes. Its presence strengthens the soul of the forest.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigflxss4hsn4zrirndgzpw7cw4da5kzr2ets477kd3z53hv7h7vru",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihb4b5mek6rjd27n4ul3b46tap4zztapqvxokskvwverq2bn6epba"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "mossback-guardian",
+  "faction": "Nature",
+  "species": "Mossback Guardian",
+
+  "stages": {
+    "baby": {
+      "name": "Mossback Turtle",
+      "stage": "Baby",
+      "description": "A tiny turtle hatchling with a soft mossy shell and gentle emerald eyes. Forest energy gathers around its small steps.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigketwu2pnmvqz6hjt6xegq6pe6l5ucvllvh4rothyy4femzvdney",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiekiirl2szcdud7dfbql45vwoqrjivrhq6lt3kgqhblaiaajqm77e"
+    },
+
+    "young": {
+      "name": "Young Moss-Shell Turtle",
+      "stage": "Young",
+      "description": "A developing moss-shell turtle whose stone shell grows thicker and more rune-like as forest magic infuses its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihfsbo3b3alfztwnnmqtwjeg2n2klvzx42tr27sofuyaobpbgisqm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeietn7zygjbn7627er6xihviilgohwzoy2rztw4yr55hvonkmiuefu"
+    },
+
+    "adult": {
+      "name": "Mossback Guardian",
+      "stage": "Adult",
+      "description": "A colossal forest guardian with a massive rune-covered shell. Moss and vines flow like a living cloak over its ancient stone armor.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiftll5kcbdleoyjgwwojre5gbk4ypiqxtq37ngkulevssgj3rmoga",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibyzvvs3flze7joaf3ilzvpfc2viuwtnkhkahcyxtvzyap3btwzce"
+    }
+  }
+}

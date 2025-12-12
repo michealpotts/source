@@ -1,0 +1,31 @@
+{
+  "id": "breeze-sylphlord",
+  "faction": "Nature",
+  "species": "Breeze Sylphlord",
+
+  "stages": {
+    "baby": {
+      "name": "Breeze Sprite",
+      "stage": "Baby",
+      "description": "A tiny floating wind spirit with soft leaf-wings and a glowing emerald core. It rides gentle breezes through ancient forests.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigjkpqzot4hq7chdbuv5od4lmjw2n3ggh4d2xqtw7u3lzdfqlwsoe",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigoezp4grv2yzkkbwqdg47zop6glqdm5jc4535vve4rghjybx6g7i"
+    },
+
+    "young": {
+      "name": "Young Sylph",
+      "stage": "Young",
+      "description": "An adolescent sylph forming a semi-humanoid shape. Its wind aura strengthens as its wings grow into leaf-like blades.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigt2kp67l6fvhol6jjeketjgxtqvc5fsgkyb5v3zi5q6kdailqsga",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih6e4rm6iwqr3diqhpm25tpzmebee4zaphmhlzuv6msaqbkpuuuf4"
+    },
+
+    "adult": {
+      "name": "Breeze Sylphlord",
+      "stage": "Adult",
+      "description": "A majestic wind spirit lord with radiant wing-plumes and swirling air cloaks. It commands the winds of the ancient groves.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiakathlaalsi6u7hps3ak7stjrwuti6nc35ggbp6onet3hbqbftd4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeidymgixgvrrga6f7bgtnypeyrlxfeifbmagg3yeljary4rkirdneu"
+    }
+  }
+}

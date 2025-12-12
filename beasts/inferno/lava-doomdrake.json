@@ -1,0 +1,31 @@
+{
+  "id": "lava-doomdrake",
+  "faction": "Inferno",
+  "species": "Lava Doomdrake",
+
+  "stages": {
+    "baby": {
+      "name": "Lava Wyrmling",
+      "stage": "Baby",
+      "description": "A tiny molten wyrmling with glowing magma veins and stubby wings. Its gentle heat radiates from every breath.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicfhyfl5hmpquh5df2daat7jbcv5nsgt5ozp3b6iv57dmyilf3kgi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibmo22xvt6eprezgx5ywgccd3e2kuw2r4bkj4wa43hsm7lcvtgcae"
+    },
+
+    "young": {
+      "name": "Young Lava Drake",
+      "stage": "Young",
+      "description": "An adolescent molten drake forming lava armor plates along its neck and spine. Its wings grow stronger as volcanic power awakens within.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihdl25o6nixnkz7rrvb2q5dewq5tw5yjwi4ei7aziegx7v7imaf6q",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiht7ftgtbvthkhg74sqvjzhbwwhbukp73r7zxadc2n4pnzhkeurva"
+    },
+
+    "adult": {
+      "name": "Lava Doomdrake",
+      "stage": "Adult",
+      "description": "A colossal molten dragon radiating volcanic fury. Its glowing magma armor and fiery wings make it one of Inferno’s deadliest predators.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihye6d27qhcp5ufwz7jy5ntzyf5mv5i6lloph6ebdts4q2rdw7bxm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiepjprfqjqfocuo7mzpplsc2budkgjiahriaaz7fbpdcupwbrzvnu"
+    }
+  }
+}

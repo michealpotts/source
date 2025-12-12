@@ -1,0 +1,31 @@
+{
+  "id": "verdant-bladeclaw",
+  "faction": "Nature",
+  "species": "Verdant Bladeclaw",
+
+  "stages": {
+    "baby": {
+      "name": "Verdant Lynx",
+      "stage": "Baby",
+      "description": "A moss-furred lynx cub with glowing leaf-shaped markings. Leaf-blades begin to bud from its forelegs.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiazq2czvdeb562lpqm6y7ky5uayv5yytnjhvoczvry6wzlzzyyiu4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeid3crqq5l5n2qt3g4sqejacwn6bgoz25xutwddzferpdfby5o73bq"
+    },
+
+    "young": {
+      "name": "Young Bladeclaw",
+      "stage": "Young",
+      "description": "An agile adolescent lynx with developing leaf-blades and sharper bioluminescent markings along its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihiqaeveyyh4kdpqbry6udfdq4hlbbgakulrtgg7o4ehwilzyi42i",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihclga6njseg5o447pifemzo7ocehoyibmvhekmqt5rg736uwfnpq"
+    },
+
+    "adult": {
+      "name": "Verdant Bladeclaw",
+      "stage": "Adult",
+      "description": "A legendary forest predator with fully grown leaf-blade limbs and glowing runes. It moves with deadly, silent precision.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibjkx4ljl464fdnqthlkrwlnmfai4qrkx7qsfqbuctt2mqrvmcx2a",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigtqhr3sggv3yyixmbi73x6yg2zxzdfgjfysbohue2q5a7r2cvlry"
+    }
+  }
+}

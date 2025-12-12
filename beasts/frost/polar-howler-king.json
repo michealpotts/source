@@ -1,0 +1,31 @@
+{
+  "id": "polar-howler-king",
+  "faction": "Frost",
+  "species": "Polar Howler King",
+
+  "stages": {
+    "baby": {
+      "name": "Polar Howler Pup",
+      "stage": "Baby",
+      "description": "A fluffy frost wolf pup with oversized ears and glowing cyan eyes. Its tiny icy fangs hint at the powerful alpha it will one day become.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicva5ivrkmttkllntauyblljxoeako42lq6a4hq4hzuky3eiqk4cm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibyympjo4skgwyj4pzcsrielvzbg3cbfzm3phrenx5ovkdqzqa64a"
+    },
+
+    "young": {
+      "name": "Young Polar Howler",
+      "stage": "Young",
+      "description": "A developing frost wolf whose crystalline mane is beginning to grow. Agile and proud, it practices its first icy howls beneath the frozen moon.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigrr2efhkxfdxmnk3jioml5t64lzmgmn5ephirkra5ox4f2sogury",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigbjduoikdqldmhjcl5sc5jkrgrby6pxm4tkg5fy6yiwsyrvtl4x4"
+    },
+
+    "adult": {
+      "name": "Polar Howler King",
+      "stage": "Adult",
+      "description": "A majestic alpha frost wolf crowned with a massive crystalline mane. Its howl commands the winter winds, echoing across frozen lands.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeig5o5il7zavcgx34ia7qrhyvdqa6mwbpyerjdw2mnkdfvdcbzlvte",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeie5ksxhqw34w7g7zv453p6urovog4g5mki6qywoyo6hfc6hnnskj4"
+    }
+  }
+}

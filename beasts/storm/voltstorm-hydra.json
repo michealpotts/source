@@ -1,0 +1,31 @@
+{
+  "id": "voltstorm-hydra",
+  "faction": "Storm",
+  "species": "Voltstorm Hydra",
+
+  "stages": {
+    "baby": {
+      "name": "Volt Serpent",
+      "stage": "Baby",
+      "description": "A tiny storm serpent with metallic scales glowing along its spine. Sparks flicker when it moves.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib7u6cp4qrp34xwmt4p277xgbt3zke6zgoitoa4dd7fnhkqlp2bhe",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigpxpmwbononrnrf2f2xszb2geu6c5arrltdoalmyynuatucvemt4"
+    },
+
+    "young": {
+      "name": "Hydrahead",
+      "stage": "Young",
+      "description": "A young multi-headed serpent forming its second head. Lightning dances between its growing horns.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeia7iniikqqujnqyfz3usk45voi7s2ashl2x5ckhmwrxmhwcj6zls4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiajycp3g3s7etzesdul3m4t7khm3xhdrcrtzs2zamqp25tafajsmm"
+    },
+
+    "adult": {
+      "name": "Voltstorm Hydra",
+      "stage": "Adult",
+      "description": "A legendary storm hydra with electrified jaws and three lightning-forged heads. Its thundercore pulses with raw power.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicadp46rbqtibmnvspclrfbqtzi4l7wzk3qco4rtvvssrdbxmvp3u",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifrw226rrfogl4l4hjz77a4ugeurusiwlbygdhymah76zygqoxo44"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "gale-stormlord",
+  "faction": "Storm",
+  "species": "Gale Stormlord",
+
+  "stages": {
+    "baby": {
+      "name": "Gale Sprite",
+      "stage": "Baby",
+      "description": "A tiny wind spirit made of swirling storm mist. Lightning sparks orbit around its glowing eyes.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigcapxovgubyk4kcg4raw4xd6qb46por3zk63tivpo2rimyenmeqa",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeig4swt5vfnsk2h5qazieamubv57uvfjjqxziis54q7jrk4azc55dy"
+    },
+
+    "young": {
+      "name": "Stormwisp",
+      "stage": "Young",
+      "description": "A forming storm elemental with lightning veins and a swirling wind-body. Electricity flows through its growing shape.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiaxzduas54t3rnnnfb3w35p5tz73a7xfr7nfxdkklae4zlxcbzbma",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibl2thb55bs7l7qjf5rvk53xducf3cnnlcxpzt2cdn4zlyn4s5kmm"
+    },
+
+    "adult": {
+      "name": "Gale Stormlord",
+      "stage": "Adult",
+      "description": "A legendary storm elemental with lightning-forged limbs, a wind halo, and a swirling storm vortex around its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidlrdmintr4o327p2753ohacfgw2wfeme5adllscznv3tgblftayi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeidyjdpwxrlfvtjbq3gskwcc2idepyentrdu6imprztrdrdvaljeem"
+    }
+  }
+}

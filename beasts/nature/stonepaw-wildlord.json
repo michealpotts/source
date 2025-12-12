@@ -1,0 +1,31 @@
+{
+  "id": "stonepaw-wildlord",
+  "faction": "Nature",
+  "species": "Stonepaw Wildlord",
+
+  "stages": {
+    "baby": {
+      "name": "Stonepaw Cub",
+      "stage": "Baby",
+      "description": "A moss-furred cub with tiny stone plates and glowing runes. Its body grows stronger with the rhythm of the ancient forest.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicosorjikk4nhr3kfqsvwylx65xczefaqnlr3yhlh72tby3lwmlpm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihjfihrln4cgxpo4hombao5n6addoy4di73af5xslqb7q7q3jtgfy"
+    },
+
+    "young": {
+      "name": "Young Stonepaw",
+      "stage": "Young",
+      "description": "An adolescent guardian beast developing thicker stone armor and growing earth-runes. It stands as a protector of the groves.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigwpbiuluzf3frimqhp7otlpfi6p54x2eey6vtsp2hskxs36bxpym",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeidebbgijjzotwxepofajx7dklv6dcxwdkuh74rdcf7jn26ql2l5ly"
+    },
+
+    "adult": {
+      "name": "Stonepaw Wildlord",
+      "stage": "Adult",
+      "description": "A towering forest guardian fused with stone, moss and ancient runes. Its mighty presence defends the heart of Nature.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeifdagjt5exdtaqfczpm6vbz57vfgdjushqjh7i7vb4r24jgjymq5i",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeie6rlpgzijrqnzbsd6qkxtvw3ciw5s7e3ltk4gvfegomwcc6ldzd4"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aurora-spiritlord",
+  "faction": "Frost",
+  "species": "Aurora Spiritlord",
+
+  "stages": {
+    "baby": {
+      "name": "Aurora Sprite",
+      "stage": "Baby",
+      "description": "A tiny frost sprite born from frozen starlight. It floats softly, leaving faint aurora trails in the cold air.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibqmfrmk3vm3hmiyg7c2yscpekfkfhq4swlv4rvtofrkzaard4uf4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiecuykgw5n4z5mggqahmzyt4nz5sro3j6ncgbwu7roh5vcvn57dqq"
+    },
+
+    "young": {
+      "name": "Young Aurora Spirit",
+      "stage": "Young",
+      "description": "A developing frost spirit forming a humanoid shape. Its aurora trails grow stronger as it channels the magic of the winter sky.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeietlxsekxdcdkrydmrwpvk5ytymytlp76mcu4slgzrrefmra7ikyu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihs64sw6srykwcp3w4zdp6qnmqwrpr34pke4l6iukmnbunozh6kzq"
+    },
+
+    "adult": {
+      "name": "Aurora Spiritlord",
+      "stage": "Adult",
+      "description": "A majestic frost elemental whose body flows with aurora energy. It commands the frozen skies with grace and celestial power.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigbux5m22fbr3vogydvrp3z45nvolbtcst4r7w3zbucr2pxgs7ky4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeid3u2djvjwqhbx7oaloeuloklsef2qyn46idqqooou7f7c57j75ba"
+    }
+  }
+}

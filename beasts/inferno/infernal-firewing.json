@@ -1,0 +1,31 @@
+{
+  "id": "infernal-firewing",
+  "faction": "Inferno",
+  "species": "Infernal Firewing",
+
+  "stages": {
+    "baby": {
+      "name": "Infernal Moth Larva",
+      "stage": "Baby",
+      "description": "A tiny molten larva with ember fuzz and soft glowing segments. Its body warms the air as it crawls across volcanic stone.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeie75xtbmcd3t4zwihf4pkaxvx2qcrog32fyjb45ra4hj4j5wofj4m",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigxbwchcnyyozqn54scwti4uifqkqtnwi5ymgvhpeqhwup6mx6yki"
+    },
+
+    "young": {
+      "name": "Young Emberwing",
+      "stage": "Young",
+      "description": "A developing molten moth with early fiery wing buds. Ember veins pulse with rising infernal energy.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeid3iefmd3yb5tshk5vjuzwnnkpa2ffhlj5dapepkbrqpxswu53rpu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiddtbsrqafs5tq3rmfithtocs4tctaqmqa5tlye2w327li6w4raiy"
+    },
+
+    "adult": {
+      "name": "Infernal Firewing",
+      "stage": "Adult",
+      "description": "A blazing infernal moth whose wings burn with volcanic fire. It lights the dark skies with its molten radiance.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeichdpnnqy4455y4kzcv2qj3dwjdzz3uwkgeieuuvzfaepmt2723km",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibf43wzizoptceyfwfwxyq55pb3g2mrhqwyco75rjwktua73t72ba"
+    }
+  }
+}

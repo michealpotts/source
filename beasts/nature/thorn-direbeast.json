@@ -1,0 +1,31 @@
+{
+  "id": "thorn-direbeast",
+  "faction": "Nature",
+  "species": "Thorn Direbeast",
+
+  "stages": {
+    "baby": {
+      "name": "Thorn Cub",
+      "stage": "Baby",
+      "description": "A small forest cub with tiny thorn buds forming along its back. Its mossy fur blends naturally with its woodland surroundings.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigjuj2yej6iqk3spzgaioalopd572mhmd3vymxy7ssqwqghwxeuzu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiez64cnu6cpqzrwt4h3ueoysm67vcsg7ifctd77cbvx52srzfxdvm"
+    },
+
+    "young": {
+      "name": "Young Thorn Beast",
+      "stage": "Young",
+      "description": "An adolescent forest beast developing its first thorn armor plates. It grows quicker and more aggressive as vines strengthen across its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeid7kky2sxrj2dij3j5hxxuumaodh26azjwhiwicm7pnqu6z7drhoi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigwudnzg3ifjiptobsdd4aisl6w4nafsu6mcjogvqpcwwwp5ythrq"
+    },
+
+    "adult": {
+      "name": "Thorn Direbeast",
+      "stage": "Adult",
+      "description": "A powerful forest predator armored in thick vines and thorns. Its roar echoes through the ancient groves, commanding the wild.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihyrfhpxxbp4le4ly2n7sqoer66bpjrqiyqche4oew27s7pigrmju",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeig7aixhgt2222mcxbc6jfryro6qjqt6ntjxtaf5nlgdy6uelxbzqe"
+    }
+  }
+}

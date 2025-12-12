@@ -1,0 +1,31 @@
+{
+  "id": "ashborne-direlion",
+  "faction": "Inferno",
+  "species": "Ashborne Direlion",
+
+  "stages": {
+    "baby": {
+      "name": "Ashborne Cub",
+      "stage": "Baby",
+      "description": "A tiny ember lion cub whose molten mane buds glow like soft coals. Curious and warm, it draws strength from volcanic heat.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib2cdd5fsaqfnrprzqfmla2snx4f4hxyioywzmledggikroyjyfne",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiawa4kev4h4pfgkljwn56nojte33xiyhfsaszqbuipw5aqgtvevki"
+    },
+
+    "young": {
+      "name": "Young Ashborne Lion",
+      "stage": "Young",
+      "description": "An adolescent ember lion forming a molten mane. Its fiery spirit strengthens as molten cracks spread across its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicsrj24nahgi4azqosg4ljulkf2pttlajmc4cbv5f6nf4jk7ki3be",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihdtycdmjqkcmh6l5ua44q65rae6hf3zi37enmn6ldinnb3b6d5oq"
+    },
+
+    "adult": {
+      "name": "Ashborne Direlion",
+      "stage": "Adult",
+      "description": "A regal infernal lion crowned by a blazing molten mane. Its roar echoes like volcanic eruptions, radiating overwhelming heat.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigm4uxzx4ifo3r4x25ig7osfmolqf5ddra44f2a7zjuf57y72evhm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigi3ixddvyxhpsremqddqgkgyvolasizn7fvynug2tjbldy7lygxi"
+    }
+  }
+}

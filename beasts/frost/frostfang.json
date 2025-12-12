@@ -1,0 +1,29 @@
+{
+  "id": "frostfang",
+  "faction": "Frost",
+  "species": "Frostfang",
+
+  "stages": {
+    "baby": {
+      "name": "Frostfang Whelp",
+      "stage": "Baby",
+      "description": "A newborn Frostfang pup whose crystalline fur has only begun to form. Its tiny frost breath chills the air around it as it learns to stand on icy ground.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeialrncdqndx4neh3nkkbbfjrryaub5cflc45zhigsxztpdgpr5qgq",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeichzsh6drmjxxyx65kk2mufrjq77ifhoqjugp3eoudo3xjxumpihq"
+    },
+    "young": {
+      "name": "Young Frostfang",
+      "stage": "Young",
+      "description": "A developing Frostfang learning to channel lunar frost energy. Its crystalline armor is partially grown, and its howl begins to echo with icy resonance.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiadgkwn4eab6m3qz5vsfxrnrxcafkgjdp64m3lhnki5yv4mf25nwe",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicaopmvh4az6bjlu5vhbs733vsgxzz4ccal7ibdwvmzoxpo3ntb5q"
+    },
+    "adult": {
+      "name": "Frostfang Alpha",
+      "stage": "Adult",
+      "description": "The fully evolved Frostfang, a towering ice wolf whose crystalline armor pulses with ancient lunar frost. Its howl can freeze the battlefield and command the winter winds.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicqxetpl27oeppnd7jfwfot6mud4jrwiyl5f2f6iuthcm3prbydam",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihlmj3vkl77jipan26ozwv2twbgw52hkw3wp7xgbs63xyooz672vy"
+    }
+  }
+}

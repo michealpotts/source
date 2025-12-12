@@ -1,0 +1,31 @@
+{
+  "id": "snowstride-phantomclaw",
+  "faction": "Frost",
+  "species": "Snowstride Phantomclaw",
+
+  "stages": {
+    "baby": {
+      "name": "Phantomclaw Kitten",
+      "stage": "Baby",
+      "description": "A playful frost lynx kitten with tiny crystalline claws and bright cyan eyes. Though small, it moves with early signs of future phantom-like agility.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibw4t6nngjhuc6qytfu6ydhvc2ojhpd47uh2rjbltstdlj54jxxd4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiday3krrtj6bku5ipfthymd3nrvo47iehmyyw3o6rir56pqgyyxgu"
+    },
+
+    "young": {
+      "name": "Young Phantomclaw",
+      "stage": "Young",
+      "description": "An adolescent frost lynx growing sharper crystal claws and spectral ice markings. Its movements become swift and precise as it learns to hunt the frozen winds.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigcdrgowurpimyz3j23e6mt6uatzfoawmqgw6552o6yfogvqts74m",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicmrcnwu4h5bmjohr5hm7hkmgg35gcexn6qeykdimtngaxiu3ghwq"
+    },
+
+    "adult": {
+      "name": "Snowstride Phantomclaw",
+      "stage": "Adult",
+      "description": "A deadly frost lynx assassin whose crystalline claws slice through ice and shadow. Its spectral stride leaves cold echoes across the battlefield.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeif5dvyuq6m7pcnumqurk6pzwonb3th6kbc3qxpigm4fob4wdxv6au",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeif76n3lsu2v7j4r43qwk4lih5yjyiiq2nr77dfy22y6lizg6hmrwi"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "frostmoth-monarch",
+  "faction": "Frost",
+  "species": "Frostmoth Monarch",
+
+  "stages": {
+    "baby": {
+      "name": "Frostmoth Larva",
+      "stage": "Baby",
+      "description": "A tiny frost larva covered in icy fuzz. Its soft glow and gentle movements mark the early beginnings of a future monarch.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibz4lqotntj5agglqqy5pfajn3vaym6sgntqi2byk4rfbxn3rht4i",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeib4acc3et65c5r4ts4qrwhortey4s7ex6nyssiyzzvei4d2lgkxd4"
+    },
+
+    "young": {
+      "name": "Young Frostmoth",
+      "stage": "Young",
+      "description": "A developing frost larva forming crystalline plates along its back. Its body begins to radiate lunar frost energy as it prepares for transformation.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihmhsawxbvob4vdhswpiq4z4f5gp6sjohdfmq24x4ygcrhr55vn4u",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifktwkdkk6xbkc6viephwj33uiwnz4hiylgviszamfbsxff5c4tqy"
+    },
+
+    "adult": {
+      "name": "Frostmoth Monarch",
+      "stage": "Adult",
+      "description": "A magnificent frost moth with glowing crystalline wings. It commands the frozen winds and drifts gracefully across the moonlit sky.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeih6kc6giv4zsuj42tcqp5vuyznvrm5g3yr3e7czbv63odbnchkqk4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicctm2maq2fxnw5oi3n2xjrwihe7zyygfvgblj7yrjv33emxpplfm"
+    }
+  }
+}

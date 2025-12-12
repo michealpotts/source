@@ -1,0 +1,31 @@
+{
+  "id": "icehorn-sovereign",
+  "faction": "Frost",
+  "species": "Icehorn Sovereign",
+
+  "stages": {
+    "baby": {
+      "name": "Icehorn Fawn",
+      "stage": "Baby",
+      "description": "A gentle frost staglet with tiny budding crystal antlers. It radiates a soft lunar glow as it learns to walk across frozen plains.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib2bq4l37zwdhci6sulu6gqwfdyl66hubb3yw3lyekhkuvtinwtxi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiez6labgttycdqqajfjqvribpq7eoa23ozpkqokz7h7g5gmkcpwqi"
+    },
+
+    "young": {
+      "name": "Young Icehorn",
+      "stage": "Young",
+      "description": "An adolescent frost stag developing elegant crystalline antlers. Its steps echo with early signs of regal power.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihwzd366o2kpkazmw5ve5iozynxkyfsn4zsser2nmo7g3ni7rh5oa",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibr3h3ouopbl2f7svcwo5byyamgso4iyk27k53tta53ze4bufgvia"
+    },
+
+    "adult": {
+      "name": "Icehorn Sovereign",
+      "stage": "Adult",
+      "description": "A majestic frost stag king crowned with immense crystalline antlers. Its presence commands the frozen realm, carrying the aura of winter itself.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihac7u2her75pu6y4s6a3pd6j4xqcgjqznn2343hzi4tifkqkv7qy",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeic3bw4oj4bkpdg5i25boyrdrovmv5wvkqvqpye5hdvgxhvotzw2p4"
+    }
+  }
+}

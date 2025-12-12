@@ -1,0 +1,31 @@
+{
+  "id": "sparkfang-stormwolf",
+  "faction": "Storm",
+  "species": "Sparkfang Stormwolf",
+
+  "stages": {
+    "baby": {
+      "name": "Sparkfang Pup",
+      "stage": "Baby",
+      "description": "A tiny storm wolf pup with glowing blue tufts and crackling sparks around its tail. It carries a playful but volatile energy.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibttth2tscwvtbw7t2j3reaulqv72qk43itlpwxgq5cm5l3mp3jve",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeid77yl352spjwqolped4m6uhit7nat6v6nicb7oopwl6ek6maryya"
+    },
+
+    "young": {
+      "name": "Young Stormwolf",
+      "stage": "Young",
+      "description": "An adolescent stormwolf with sharper markings and arcs of electricity crackling from its limbs. Swift and unpredictable.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeieurb3u4lccnciyk6uqywghvawv4hu5uiwictn4rd5y2ex47jxgja",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeid7ricg4etleejozbjkr4aw56pdyyuu5ps7jz3cohomkh3nvqmlti"
+    },
+
+    "adult": {
+      "name": "Sparkfang Stormwolf",
+      "stage": "Adult",
+      "description": "A legendary storm wolf whose mane crackles with living lightning. It commands the tempests with every step.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiefio4kezangbeczyby4trkiirf5gz647q5dfgsyjeo7wmmbx5cf4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiha5wf3z5ggu5ry67bv52lwohzpswxpe3eohkgvwgopy7lw3d37gu"
+    }
+  }
+}

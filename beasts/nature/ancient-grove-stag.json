@@ -1,0 +1,31 @@
+{
+  "id": "ancient-grove-stag",
+  "faction": "Nature",
+  "species": "Ancient Grove Stag",
+
+  "stages": {
+    "baby": {
+      "name": "Seedling Fawn",
+      "stage": "Baby",
+      "description": "A small forest fawn with budding wooden antlers and glowing green eyes. Leaves sprout wherever it steps.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibxsrhijcuvanvctvnh4tngctubxeaw27eefw6hhpc7hz2fbfqbcu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeieur26in6zluk3jneo3624zghnr5yrwnjp5sllci6njvzgchhfbme"
+    },
+
+    "young": {
+      "name": "Young Grove Stag",
+      "stage": "Young",
+      "description": "An adolescent stag with partially grown wooden antlers and early leaf clusters. Forest energy begins to flow through its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihrn5kumnvwj2korgup5qv45zteapqhycz66wdxbzfpvgqfqxriyu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiezwhzzxskheygzkwf55gmx5z2tds7ubfbbjqnucqx2lgoqv2dtv4"
+    },
+
+    "adult": {
+      "name": "Ancient Grove Stag",
+      "stage": "Adult",
+      "description": "A majestic guardian of the forest crowned with antlers shaped like ancient living trees. Its presence revitalizes nature around it.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidqjoycjcp54w6zh5d6gfwype42eo737l7osl4os7xv65l245lb44",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeie6mtvk57vqnoa5gywe5h7ngicemscjvlxu2tj5ufmyrlegqbvjfm"
+    }
+  }
+}

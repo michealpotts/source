@@ -1,0 +1,31 @@
+{
+  "id": "thunder-reaperbat",
+  "faction": "Storm",
+  "species": "Thunder Reaperbat",
+
+  "stages": {
+    "baby": {
+      "name": "Thunderbat",
+      "stage": "Baby",
+      "description": "A tiny bat pup with glowing electric wings. Lightning flickers inside the thin membrane.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeih62g3enkbvi2udhg4tfu3hzqgvanlln2o6gffa5mg6nj5yki3lva",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibprzq2jf42ovhzpw4fnjkgjn4s7ba2ew7voyofszy7f7izdjg6kq"
+    },
+
+    "young": {
+      "name": "Young Reaperbat",
+      "stage": "Young",
+      "description": "An adolescent storm bat with elongated wings and visible lightning veins. Electricity pulses through every flap.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibv25w6a346bptq6pg3vmxbjg54qdm22x6l4bstisa3pincfikg2a",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeib37jwc2uze7obfqmsimhd2j32bfxi4oeg5p6vgbqzksyoo7euyby"
+    },
+
+    "adult": {
+      "name": "Thunder Reaperbat",
+      "stage": "Adult",
+      "description": "A legendary storm bat whose scythe-shaped wings blaze with arcs of lightning. It commands storms from above.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiavqyfkoncn5gva6a66ic6qzm5eyvcloqjsyghzamqzzro5jt5oku",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigvuqad4gh6ud4gbug6u7fcrbr26z5wlde5ehmjmvdbw3xf6lx3gi"
+    }
+  }
+}

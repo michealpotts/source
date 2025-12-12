@@ -1,0 +1,31 @@
+{
+  "id": "ember-hellhound",
+  "faction": "Inferno",
+  "species": "Ember Hellhound",
+
+  "stages": {
+    "baby": {
+      "name": "Ember Pup",
+      "stage": "Baby",
+      "description": "A tiny fiery pup with ember horns and glowing eyes. Its body radiates gentle heat and flickering sparks as it learns to walk across molten ground.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeideftlxsush3mjrijhegtwz7peab737zttjsbagxvrgb66d4c4eru",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibxxiyuupxzrzerjsvocqnae57utfa2vkiqwndodjtcbiatpctdlm"
+    },
+
+    "young": {
+      "name": "Young Ember Hound",
+      "stage": "Young",
+      "description": "An adolescent ember hound with growing molten armor plates. The lava within its body glows brighter as its infernal strength awakens.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigbmtbvqytkcj2ie64knfgwvjc3jklxlaqdwjwt5orpmcp7bjnqby",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiegvcmxqzelutwzx4b3dh3oooq4ofvtwzoyd7mycgbox2msgyfc2a"
+    },
+
+    "adult": {
+      "name": "Ember Hellhound",
+      "stage": "Adult",
+      "description": "A powerful infernal hellhound clad in molten armor. Its fiery breath ignites the battlefield, and its eyes burn with ancient flame.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiawmkzjprda4qfhln2qoq62px7khvg7qm57zmyuuuzzubdcdcrqdi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibvcedjllxunbzjpmgfkjk6n32y363cvfhmqw24b7v2agx27uw7ti"
+    }
+  }
+}

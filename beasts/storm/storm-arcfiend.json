@@ -1,0 +1,31 @@
+{
+  "id": "storm-arcfiend",
+  "faction": "Storm",
+  "species": "Storm Arcfiend",
+
+  "stages": {
+    "baby": {
+      "name": "Storm Imp",
+      "stage": "Baby",
+      "description": "A mischievous imp born of thunderclouds. Tiny lightning horns crackle with unstable storm energy.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiafoug3ljhm6gfn5oc7kztrrcmk3tn43hby2h75skguvv7xygsx4y",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicgvopknazoxzmoczeqfzqtyvdneuko5byieix2ti5anzj3pybfxq"
+    },
+
+    "young": {
+      "name": "Arcspawn",
+      "stage": "Young",
+      "description": "An adolescent storm fiend whose horns and wings grow sharper. Electricity flows wildly across its body.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeig5uhpff4jji3dpmtcdiptebknbhtut3wl3wwzv6lwt257oxltyem",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicgdukvj5dk4kawsarlpk52lzrrvdcf523zhv56yzuao32ypmqgeq"
+    },
+
+    "adult": {
+      "name": "Storm Arcfiend",
+      "stage": "Adult",
+      "description": "A legendary storm demon infused with raw arc energy. Lightning surges through its horns, wings and claws.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicz52bdj3xcnv3azmrklpgp2htloltimzlgxfcqrlokh7r7flvw5m",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiajhckmbm24udocryicbgnldp2pa7ggvki6qikc6diwaoeknan27e"
+    }
+  }
+}

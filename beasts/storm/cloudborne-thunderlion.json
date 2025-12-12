@@ -1,0 +1,31 @@
+{
+  "id": "cloudborne-thunderlion",
+  "faction": "Storm",
+  "species": "Cloudborne Thunderlion",
+
+  "stages": {
+    "baby": {
+      "name": "Cloudborne Cub",
+      "stage": "Baby",
+      "description": "A fluffy storm lion cub with a small cloudlike mane and tiny crackling sparks on its tail.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigd45oq7c53fucznoj7vg33mi5uxwnuxiqzkueknjtlvy6dvsfva4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifkovmvrurzanjrtrwf267rfvxrhs63v5j6xv7vmzeb6g2ncrvd4y"
+    },
+
+    "young": {
+      "name": "Young Thunderlion",
+      "stage": "Young",
+      "description": "An adolescent thunderlion growing a lightning-charged mane. Storm veins glow along its powerful frame.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiex32hh3avqra3m63hwenet5nnemtj5mxsuicmboaj7r7aps6isey",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicf6nvxnxfui2bydrhsqtr66vifonxnjlxal26guazysywnyqpkym"
+    },
+
+    "adult": {
+      "name": "Cloudborne Thunderlion",
+      "stage": "Adult",
+      "description": "A majestic thunderlion with a roaring electric mane and storm aura. Lightning surges through its claws and fangs.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiak34ghceh4bvcshumlrlrzfj5ztdzlltcgyxz6cwiljycyvhymmu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifs5dzj2sivoffiwghzl6ou2cmv4kveolzkfph272jqwpylba7m3a"
+    }
+  }
+}

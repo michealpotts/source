@@ -1,0 +1,31 @@
+{
+  "id": "stormmoth-tempestwing",
+  "faction": "Storm",
+  "species": "Stormmoth Tempestwing",
+
+  "stages": {
+    "baby": {
+      "name": "Stormmoth Larva",
+      "stage": "Baby",
+      "description": "A soft storm larva glowing with blue patches and tiny crackling antennae. Lightning flickers harmlessly across its skin.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiccap5on6kzdghhldajoydzvhjmidmfl2h6bfbxx5jxhzo7ccstuy",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeidhy5lzsridx6o5sucln25o54l5gwoeghptlnu5qxokcnparsclr4"
+    },
+
+    "young": {
+      "name": "Young Tempestwing",
+      "stage": "Young",
+      "description": "An adolescent storm moth with growing wings illuminated by electric veins. Lightning dust drifts from every beat.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeifxfex2drzps3bw3o763uwacalg47kjela4y46nvsmkll4iomfs4u",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigvg7isj2tfwdxvook7fudakjy2gqqvvzh6oxwlmye2rpl5iwn3bi"
+    },
+
+    "adult": {
+      "name": "Stormmoth Tempestwing",
+      "stage": "Adult",
+      "description": "A legendary storm moth with lightning-forged wings and a powerful thunder aura. Its wingbeats scatter charged dust.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiaz6uo5mpm7avms33yl5lkcnptsmh3rkdqbaqhdla7wjgsgpccpc4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihm5y2yhlxrlg54it6ecj7avnub6ybaplepqdewpyvf7m26qxg7py"
+    }
+  }
+}

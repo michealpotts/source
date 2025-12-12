@@ -1,0 +1,31 @@
+{
+  "id": "shock-ironclaw",
+  "faction": "Storm",
+  "species": "Shock Ironclaw",
+
+  "stages": {
+    "baby": {
+      "name": "Shock Beetle",
+      "stage": "Baby",
+      "description": "A tiny metallic-blue storm beetle with glowing patterns. Sparks flicker gently from its horn.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiduzi227dinxwmfnow3abb33vv7monekuxa6o255i3qeend7t7tw4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigd3dm7ag4nnore7xhgetdbwt7csaaylhj6ewten5ass6u2onbdda"
+    },
+
+    "young": {
+      "name": "Young Ironclaw",
+      "stage": "Young",
+      "description": "An adolescent storm beetle with growing thunder claws and armored plates infused with lightning veins.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeieo4kmnerncux36gncixbywgz6cgks7g2u6kalcdq5vcpnldzaqcy",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiaiobgdkagtokbvnjoijc73vjou3acvzmyugbmgmmown642u4kyie"
+    },
+
+    "adult": {
+      "name": "Shock Ironclaw",
+      "stage": "Adult",
+      "description": "A legendary storm beetle with massive electrified claws and glowing lightning veins across its armored shell.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibubzx5kfoxid2lld6az6fu347nif2gdo2zqi676sjg4sfsohgsd4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeidbfjic76fw2axoqhoqcsyjmm3zhdxqghyktfkmq2eganjwac5ibi"
+    }
+  }
+}

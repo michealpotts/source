@@ -1,0 +1,31 @@
+{
+  "id": "petal-bloomhawk",
+  "faction": "Nature",
+  "species": "Petal Bloomhawk",
+
+  "stages": {
+    "baby": {
+      "name": "Petal Finch",
+      "stage": "Baby",
+      "description": "A tiny finch with petal-like feathers and a budding crest. It carries a gentle floral glow from the ancient groves.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeifyovhtvbviborxikajc6gam3gcsrm3lr4k4onkfufjwwdsmcg6om",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiddnegfq7b72dzwtzo7o4odhrv4zjaqv2whrsaxttqujnfc6pm7be"
+    },
+
+    "young": {
+      "name": "Young Bloomhawk",
+      "stage": "Young",
+      "description": "An adolescent bloomhawk with developing petal wings and delicate glowing runes. Its pollen aura grows stronger.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibuod7r75bbb5oe2jmhgaec2ra6w6vzcgxwivixay7gvhocck6pgu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifihra47h3fchr264jcrjl4pzvf4ngc4zfayvx3yhwktlvkqoip7a"
+    },
+
+    "adult": {
+      "name": "Petal Bloomhawk",
+      "stage": "Adult",
+      "description": "A majestic hawk with radiant petal wings and bioluminescent markings. It spreads flourishing energy wherever it flies.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihwzmp4mrx6qgup4qv3qga2mi572nwcl7523whqtp6l2c5uryk5be",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeig3mzvpiatregtnoqhzbufsuc5oas4njuqmsnetojabhip23hxzcm"
+    }
+  }
+}

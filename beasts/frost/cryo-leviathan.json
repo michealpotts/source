@@ -1,0 +1,31 @@
+{
+  "id": "cryo-leviathan",
+  "faction": "Frost",
+  "species": "Cryo Leviathan",
+
+  "stages": {
+    "baby": {
+      "name": "Cryo Serpent Hatchling",
+      "stage": "Baby",
+      "description": "A newborn frost serpent with tiny crystalline scales and a soft cyan glow. Gentle and curious, it instinctively curls to absorb lunar frost energy.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiedzt73gegw2r6lqbevblshuuuzxajhvvo4rqz4js7pi2mhq6txli",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibjsd3p7qlbjbgeued3oqfmixygredunrty7pyxcwja3jcidzj6cu"
+    },
+
+    "young": {
+      "name": "Young Cryo Serpent",
+      "stage": "Young",
+      "description": "A growing frost serpent developing long, elegant coils and early crystalline armor. Its icy breath begins to chill the air with each movement.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeifohd3fwhfcz2mxwlsafy7mvncztwtyrw2g3643ujtgnen63bif4u",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifeizgmlnbma7wlo7yoo2pb3f5dnzmriiax2swhhajt7ossxhvzyq"
+    },
+
+    "adult": {
+      "name": "Cryo Leviathan",
+      "stage": "Adult",
+      "description": "A colossal frost serpent infused with ancient frozen power. Its crystalline armor glows with lunar ice, and its breath can freeze the seas themselves.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidirvsuatstzy7l5bhe2v4gbnhrcqn7ybvgxd3etoznk6pkfbrswe",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibdkhyk3dhq5qfaq5j3nwiebpwgr7f6z2lhyxblscqjlfxahofvcu"
+    }
+  }
+}

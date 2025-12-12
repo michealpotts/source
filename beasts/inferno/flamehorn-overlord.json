@@ -1,0 +1,31 @@
+{
+  "id": "flamehorn-overlord",
+  "faction": "Inferno",
+  "species": "Flamehorn Overlord",
+
+  "stages": {
+    "baby": {
+      "name": "Flamehorn Calf",
+      "stage": "Baby",
+      "description": "A small molten calf with tiny ember horns. Its footsteps leave small glowing prints on volcanic stone.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiah2tdsev4axnooosje2tapl6yk4yx4dd5zutj25rlodynrrrtxnm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifazjhy6ttbbr5i2zw7ampfbuoezuaqjjswj74qmyoqxi2geaunzy"
+    },
+
+    "young": {
+      "name": "Young Molten Bull",
+      "stage": "Young",
+      "description": "An adolescent molten bull developing blazing horns and magma plates. Each breath radiates volcanic heat.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeigdj6xycupjnmi7raxl3yka2u3cyiuvnmgacra4l2aibymfnqel54",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigrzt7tqm5xx4acmpbuw3yaqx3jihhat3ii53ec2h4akiy5th57iq"
+    },
+
+    "adult": {
+      "name": "Flamehorn Overlord",
+      "stage": "Adult",
+      "description": "A colossal infernal bull with blazing horns and molten armor. Its roar shakes volcanic cliffs and ignites the battlefield.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicuql6wlxofocn6zzn4ek2ydhi65a2vw64knxtnlz3mbrswjuobvy",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih74edkmoiqnudbzdubvguurqmhgpag7mbroqljtiredjpzzwk64a"
+    }
+  }
+}

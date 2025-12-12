@@ -1,0 +1,31 @@
+{
+  "id": "volcano-juggernaut",
+  "faction": "Inferno",
+  "species": "Volcano Juggernaut",
+
+  "stages": {
+    "baby": {
+      "name": "Volcano Crab",
+      "stage": "Baby",
+      "description": "A small ember crab larva with a soft molten shell that glows faintly. It scuttles across volcanic rock in search of heat.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeibwturyrmuzldnsmlawrrksl2wzrklrzyxgm2ry2e45eprcfrqqfi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeibsdc7chpia2no5mb65rpnazjjlunjj7dvadiu2gb36n3f4fhv3de"
+    },
+
+    "young": {
+      "name": "Young Molten Crab",
+      "stage": "Young",
+      "description": "A growing molten crab developing volcanic armor. Its claws gain strength as magma veins pulse beneath the surface.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiehxirrlib62drhlkreyiks6ty4szdhucdg24aht6amlj4xb66q3e",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihotfcn2oxyr5epuhe5lafvorms3lvkjjl7yjybkpc4yckcmk44ze"
+    },
+
+    "adult": {
+      "name": "Volcano Juggernaut",
+      "stage": "Adult",
+      "description": "A colossal infernal crab whose molten armor radiates tremendous heat. Its massive claws can shatter obsidian with a single strike.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihkiba33op7azpvdowdjilcpj62g7gngi2f5fbnetk3xdl3no3ee4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih5tyullnb4j3uynp2tig2bnx7jevluwrfzn5c3sdfc3gn3vyjvca"
+    }
+  }
+}

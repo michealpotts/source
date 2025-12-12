@@ -1,0 +1,31 @@
+{
+  "id": "bloom-queenmoth",
+  "faction": "Nature",
+  "species": "Bloom Queenmoth",
+
+  "stages": {
+    "baby": {
+      "name": "Bloom Caterling",
+      "stage": "Baby",
+      "description": "A tiny petal-backed caterling with glowing eyes and soft pink forest fur. Flowers bloom wherever it crawls.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib5mj5ebummuixxbxoa227umva6vxda776inls3msgqerwn6pkp4q",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiaurmou3j7xg4b634d2ji52hfd2fth4cll3y3wxvrwgck2wxwzusm"
+    },
+
+    "young": {
+      "name": "Bloom Mothling",
+      "stage": "Young",
+      "description": "An adolescent mothling with partially formed glowing petal wings. Its bioluminescent markings begin to awaken.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeifrgofzh7jsvv3xcxe6uoy4xvjt7scda66ahp7au5enwshmglkp5u",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiajkis5jpzuz3e72a32elbxinfznew7l5khfg754xaapu2kudrfzq"
+    },
+
+    "adult": {
+      "name": "Bloom Queenmoth",
+      "stage": "Adult",
+      "description": "A majestic forest moth with radiant petal wings and a gentle regal aura. It glows like a blooming spirit flower in the night woods.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihykhqi6mpyw2xr6af6ltrdym5t7jgltuew7z7dtinlecvkbds5zm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih64xhlz5hxkkcd66pqw4q3s4ochyelfqoo76ylakpd4cal7fctf4"
+    }
+  }
+}

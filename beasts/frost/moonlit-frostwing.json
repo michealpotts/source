@@ -1,0 +1,31 @@
+{
+  "id": "moonlit-frostwing",
+  "faction": "Frost",
+  "species": "Moonlit Frostwing",
+
+  "stages": {
+    "baby": {
+      "name": "Moonlit Owlet",
+      "stage": "Baby",
+      "description": "A small frost owl chick whose glowing cyan eyes reflect the frozen moon. Its tiny crystal-tipped feathers shimmer softly in the cold night.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihbdaecyz5xvoakaix2gt5n7ln7a3vpqiq5s4pcfd6y5ffrw2qn2y",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih4alkqntrmkqytzikxcaj6cjaidk5e76fwsctre75myrmawenvqe"
+    },
+
+    "young": {
+      "name": "Young Frostwing",
+      "stage": "Young",
+      "description": "An adolescent frost owl growing crystalline wing feathers infused with lunar energy. Graceful and quiet, it learns to glide on frost winds.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidt6m2mdbu5zwgkkzapmljmc3nkjyf6zxh2ous7koioteznfcmkwq",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiaehvthuad3vjrxzc6caoz7n33atmcugpkrkbxmk4hdybr3pl5yli"
+    },
+
+    "adult": {
+      "name": "Moonlit Frostwing",
+      "stage": "Adult",
+      "description": "A majestic frost owl whose wings carry lunar frost magic. Its presence commands the silent winter skies, and its cry echoes through frozen valleys.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihmnyvr6a7srnkyetizzrvt35oxtfrstxcb6y7btm34lbrqtgld2q",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeib5c4p3ie2okaito3rhpd2mqyjjty4lzlx2cp3cfmss2u3mg2frba"
+    }
+  }
+}

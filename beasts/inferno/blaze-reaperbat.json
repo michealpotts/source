@@ -1,0 +1,31 @@
+{
+  "id": "blaze-reaperbat",
+  "faction": "Inferno",
+  "species": "Blaze Reaperbat",
+
+  "stages": {
+    "baby": {
+      "name": "Blazebat",
+      "stage": "Baby",
+      "description": "A tiny ember bat with glowing eyes and molten cracks in its wings. It hovers playfully above scorching ground, leaving small sparks behind.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib2wletwyacg6k7xentfji7igmai64xncprjf5lz3nxp5ruzzkegu",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih6imman7h26ai4xv6aqpkk64qric4yvxafquptjh5gpj6b4nrqcu"
+    },
+
+    "young": {
+      "name": "Young Molten Bat",
+      "stage": "Young",
+      "description": "A developing molten bat with growing fiery wing membranes. Its molten veins glow brighter as its infernal power forms.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihhjvxxrv5cv6gzp62uiht5echytcc6d26yixnd2eelolibpyp4bi",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeif7h46epzkrtk5t5ydkygt2ctkj4fizrplxugsqyttpke6xeeif2a"
+    },
+
+    "adult": {
+      "name": "Blaze Reaperbat",
+      "stage": "Adult",
+      "description": "A fearsome infernal bat with massive lava wings. Its presence scorches the air as it soars through volcanic storms.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidredpzyqssjymk33gwg7prn63wwgmfvag5bt2d4tigayg23phft4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeie22xsxhf5hn2jc2zjghlwbkilkfsc24umgtcde4zphrb7upavyzi"
+    }
+  }
+}

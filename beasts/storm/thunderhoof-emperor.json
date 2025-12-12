@@ -1,0 +1,31 @@
+{
+  "id": "thunderhoof-emperor",
+  "faction": "Storm",
+  "species": "Thunderhoof Emperor",
+
+  "stages": {
+    "baby": {
+      "name": "Thunderhoof Calf",
+      "stage": "Baby",
+      "description": "A tiny electric stag calf with glowing spots and small lightning antler nubs. Sparks flicker from its hooves.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeieuivmjlnt2clvzhdvql2v4zmivlvj2jzvhtif6db4aqjxmhhpdwe",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiflejvt4yvuvfeowftydqhhdsguge57eyp7c4qfzclgzawuo5hwk4"
+    },
+
+    "young": {
+      "name": "Young Emperorhoof",
+      "stage": "Young",
+      "description": "A growing storm stag forming its glowing antlers. Lightning dances across its body as power builds.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeicitq6ns5bdezficzsd2bjyz7dagglqdnezd6jremgkcumofpkjdm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeic4xvn4n35mnx4yxumkujmfghn37ktwntfqvtesys2tt3t5ya6i5a"
+    },
+
+    "adult": {
+      "name": "Thunderhoof Emperor",
+      "stage": "Adult",
+      "description": "A colossal storm stag king with lightning-forged antlers and a roaring thunder aura. It commands the skies with every step.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihw467yehhwzlzo7rz7i5ztsphxc2r4bpxi7rq6as7dcnlbst2ezm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicnebscfsljiqaaowksmvwv5eo5p67osqilkkbillms6y7qg3mwpq"
+    }
+  }
+}

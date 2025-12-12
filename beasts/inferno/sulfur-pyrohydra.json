@@ -1,0 +1,31 @@
+{
+  "id": "sulfur-pyrohydra",
+  "faction": "Inferno",
+  "species": "Sulfur Pyrohydra",
+
+  "stages": {
+    "baby": {
+      "name": "Sulfur Serpent",
+      "stage": "Baby",
+      "description": "A tiny molten serpent with glowing sulfur eyes and warm ember cracks across its scales. Its quiet heat hints at power yet to awaken.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeie6ssf2viqc35vtzhit4h4xsj26knzhsf5zz6v27zxtdaes4cukau",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihko5w47z3rqry4emqz5fwfg4zzuvjqhchjphhvqknchbr35n7ir4"
+    },
+
+    "young": {
+      "name": "Twinflare Serpent",
+      "stage": "Young",
+      "description": "A developing molten serpent growing two heads and early magma scale plates. Its twin voices hiss with rising volcanic fury.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidbjso2m32gwf2ak72x3czbe7sq6hebdscm434oyfanpi7lryxgrq",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiamytzib5a3fphy2bzlo3ovoh63whzu3rhm3z47quiwe66zevsiga"
+    },
+
+    "adult": {
+      "name": "Sulfur Pyrohydra",
+      "stage": "Adult",
+      "description": "A colossal two-headed hydra with blazing molten armor. Both heads exhale volcanic heat, dominating the infernal battlefield.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib5nfxs7odlpljv5v6tcolnpbf4h275clowewbxdfknfgvdgj6zda",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiaw2ogtw6da3zvzwutjnmdmntsqiuwu5upwhaeokorwnhidnwa4yq"
+    }
+  }
+}

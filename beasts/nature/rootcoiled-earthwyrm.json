@@ -1,0 +1,31 @@
+{
+  "id": "rootcoiled-earthwyrm",
+  "faction": "Nature",
+  "species": "Rootcoiled Earthwyrm",
+
+  "stages": {
+    "baby": {
+      "name": "Root Serpent",
+      "stage": "Baby",
+      "description": "A tiny moss-scaled serpent with small leaf buds sprouting from its body. Forest magic gently coils around its tail.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiacmuoxgc4ovrafua37tphqptfkroaw7w4nils42nugdzo6msvrou",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicugecsfezg6diur2dihphob5efzwuxhsfegmrno63kgw7mbjswli"
+    },
+
+    "young": {
+      "name": "Vine-Coiled Serpent",
+      "stage": "Young",
+      "description": "An adolescent serpent developing vine coils and early bark armor. Its body begins to resonate with ancient earth energy.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiclx3s53d5bsk5njp5mk7vn5c5bl6bo57cz42ubdzc4iuazczaw3e",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiebgcz5fv25auq5rtropga3cd5gvpqp533abouq3cwmjjspu2zthm"
+    },
+
+    "adult": {
+      "name": "Rootcoiled Earthwyrm",
+      "stage": "Adult",
+      "description": "A colossal wyrm wrapped in living roots and carved bark armor. Glowing runes pulse with the heartbeat of the ancient forest.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihd4ts4rugsvzrtx6yf3cr4qwgdyiqtfa7yzdweasrmoejreeyrku",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeia5ygrtsnzr6yt3ifen3v4y4xf4mmz4jz56q336ue5p5aneu2hkka"
+    }
+  }
+}

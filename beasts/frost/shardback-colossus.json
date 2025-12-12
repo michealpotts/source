@@ -1,0 +1,31 @@
+{
+  "id": "shardback-colossus",
+  "faction": "Frost",
+  "species": "Shardback Colossus",
+
+  "stages": {
+    "baby": {
+      "name": "Shardback Hatchling",
+      "stage": "Baby",
+      "description": "A tiny frost tortoise with a rounded icy shell. Small crystal bumps shimmer faintly as it takes its first steps across frozen ground.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidtoj4fzeev4aopbqfcxub7skq27wfht4p6bdhlch2bgez737xaam",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeihw6forzu6g533tmw6pduadf5w6eiansdgu6jxobys5qip2dbssyq"
+    },
+
+    "young": {
+      "name": "Young Shardback",
+      "stage": "Young",
+      "description": "A developing frost tortoise with partially formed crystalline plates on its shell. It steadily grows in power as its ancient armor begins to awaken.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeidz75rv3plh26pwvxkvk7e3kwxjfjxzsfreqsheei4vwvygp6fm4e",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeicwsysun7psucgc6pm3ov2yfgd4m4xgmiof4amdfbvhku5cka3hne"
+    },
+
+    "adult": {
+      "name": "Shardback Colossus",
+      "stage": "Adult",
+      "description": "A colossal frost tortoise encased in massive crystalline armor. Its shell radiates ancient rune energy, making it nearly indestructible on the battlefield.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib5wmkzx3hkr6fue7xqipo4dwks43uw3tlxtnvgpfstzjlxo5xmtq",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifjj7g5evbfxubjsifnz65wyqiamk2y2yhvulagfywxdl63jjd3e4"
+    }
+  }
+}

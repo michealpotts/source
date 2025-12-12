@@ -1,0 +1,31 @@
+{
+  "id": "tempest-skyterror",
+  "faction": "Storm",
+  "species": "Tempest Skyterror",
+
+  "stages": {
+    "baby": {
+      "name": "Tempest Wyrmling",
+      "stage": "Baby",
+      "description": "A tiny storm wyrmling that floats using static winds. Lightning flickers harmlessly along its small horns.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiaznrkpvutabbkctjgww5agum5vml2q5thbfnisu77fuuwzu3fkli",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeigkvf6xoavfx4h7eia4kc6qetdnt22dpffaurgacalhq5mk52tgee"
+    },
+
+    "young": {
+      "name": "Young Skyterror",
+      "stage": "Young",
+      "description": "An adolescent storm serpent with forming wing-fins and growing storm runes. Its coils hum with charged energy.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeiazjhdojv4w6to6sawhdrf6o6wzn47biuqsll2f6adxcv7u373oqm",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeib5x6ny3wagxem43sb7imhs3carfc3g4pio3nlxdnirvbjs45ysgy"
+    },
+
+    "adult": {
+      "name": "Tempest Skyterror",
+      "stage": "Adult",
+      "description": "A legendary storm serpent dragon wielding lightning-forged wings and a thunderous aura. It rules the skies during tempests.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeie7xk4jaxchabioqetn5bempwmje2gno22sss2u3bzyvo5woxkmyy",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeih2owisynfcclzs7felejfjwsmnwyvqf2n2yvxrzv64mm2fr52ixe"
+    }
+  }
+}

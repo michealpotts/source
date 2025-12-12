@@ -1,0 +1,31 @@
+{
+  "id": "molten-ironclad",
+  "faction": "Inferno",
+  "species": "Molten Ironclad",
+
+  "stages": {
+    "baby": {
+      "name": "Molten Beetle",
+      "stage": "Baby",
+      "description": "A tiny ember beetle larva with a soft molten shell. Glow pulses gently as it absorbs heat from volcanic ground.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihxdjk3hltb5gu4fjdanw66xo5rnkjrcujlcrpcqeaw6mk5mjlyi4",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeiacc6zz7pzrxnx4wtx3n7r3w63rohlijfxgbfqidr2czbgeizujfq"
+    },
+
+    "young": {
+      "name": "Young Ember-Plated Beetle",
+      "stage": "Young",
+      "description": "A developing beetle with partially formed molten armor plates. Its shell grows hotter and harder with every molt.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeib3y5nyyabnpmvfhplucezkum2wtzmowlm3nbo5wxlingmnspqn6y",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeif2ko3apyugm5hg55xaq63az4c5m24kn3crro7t2r46phdlh66dbi"
+    },
+
+    "adult": {
+      "name": "Molten Ironclad",
+      "stage": "Adult",
+      "description": "A colossal infernal beetle armored in thick molten plates. Its molten shell radiates overwhelming volcanic heat.",
+      "image": "https://gateway.pinata.cloud/ipfs/bafybeihjhxqkjxwk3te4tvvp64snicavf6gsployantkhuly4xr3egynrq",
+      "animation": "https://gateway.pinata.cloud/ipfs/bafybeifxpe6523g7vpj7rghs5m5gsvtwww6c4vfo2fujlcupk5vfogwa2y"
+    }
+  }
+}
